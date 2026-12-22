@@ -3,12 +3,77 @@
     <title>Ahdooma</title>
     <link href="https://Ahdooma.github.io/Ahdoomaland2/feed.xml" rel="self" />
     <link href="https://Ahdooma.github.io/Ahdoomaland2" />
-    <updated>2026-11-12T17:14:53-08:00</updated>
+    <updated>2026-11-14T11:02:40-08:00</updated>
     <author>
         <name>Ahdooma</name>
     </author>
     <id>https://Ahdooma.github.io/Ahdoomaland2</id>
 
+    <entry>
+        <title>Grass Fed Beef</title>
+        <author>
+            <name>Ahdooma</name>
+        </author>
+        <link href="https://Ahdooma.github.io/Ahdoomaland2/work/grass-fed-beef/"/>
+        <id>https://Ahdooma.github.io/Ahdoomaland2/work/grass-fed-beef/</id>
+        <media:content url="https://Ahdooma.github.io/Ahdoomaland2/media/posts/9/Grass-fed-beef-mock-up-1.png" medium="image" />
+
+        <updated>2026-11-14T11:02:40-08:00</updated>
+            <summary></summary>
+        <content></content>
+    </entry>
+    <entry>
+        <title>WILD BITES</title>
+        <author>
+            <name>Ahdooma</name>
+        </author>
+        <link href="https://Ahdooma.github.io/Ahdoomaland2/work/wild-bites/"/>
+        <id>https://Ahdooma.github.io/Ahdoomaland2/work/wild-bites/</id>
+        <media:content url="https://Ahdooma.github.io/Ahdoomaland2/media/posts/8/Wild-bites-mockup-1.png" medium="image" />
+
+        <updated>2026-11-14T11:01:44-08:00</updated>
+            <summary></summary>
+        <content></content>
+    </entry>
+    <entry>
+        <title>Muri</title>
+        <author>
+            <name>Ahdooma</name>
+        </author>
+        <link href="https://Ahdooma.github.io/Ahdoomaland2/work/muri/"/>
+        <id>https://Ahdooma.github.io/Ahdoomaland2/work/muri/</id>
+        <media:content url="https://Ahdooma.github.io/Ahdoomaland2/media/posts/7/Muri-mockup-1.png" medium="image" />
+
+        <updated>2026-11-14T10:51:48-08:00</updated>
+            <summary></summary>
+        <content></content>
+    </entry>
+    <entry>
+        <title>DAWS</title>
+        <author>
+            <name>Ahdooma</name>
+        </author>
+        <link href="https://Ahdooma.github.io/Ahdoomaland2/work/daws/"/>
+        <id>https://Ahdooma.github.io/Ahdoomaland2/work/daws/</id>
+        <media:content url="https://Ahdooma.github.io/Ahdoomaland2/media/posts/6/DAWS-mockup-1.png" medium="image" />
+
+        <updated>2026-11-14T10:51:26-08:00</updated>
+            <summary></summary>
+        <content></content>
+    </entry>
+    <entry>
+        <title>STRATA</title>
+        <author>
+            <name>Ahdooma</name>
+        </author>
+        <link href="https://Ahdooma.github.io/Ahdoomaland2/work/strata-2/"/>
+        <id>https://Ahdooma.github.io/Ahdoomaland2/work/strata-2/</id>
+        <media:content url="https://Ahdooma.github.io/Ahdoomaland2/media/posts/5/STRATA-mockup-1.png" medium="image" />
+
+        <updated>2026-11-14T10:50:23-08:00</updated>
+            <summary></summary>
+        <content></content>
+    </entry>
     <entry>
         <title>Lucent</title>
         <author>

@@ -5,10 +5,76 @@
     "home_page_url": "https://Ahdooma.github.io/Ahdoomaland2",
     "feed_url": "https://Ahdooma.github.io/Ahdoomaland2/feed.json",
     "user_comment": "",
+    "icon": "https://Ahdooma.github.io/Ahdoomaland2/media/website/Ahdooma-logo-website.png",
     "author": {
         "name": "Ahdooma"
     },
     "items": [
+        {
+            "id": "https://Ahdooma.github.io/Ahdoomaland2/work/grass-fed-beef/",
+            "url": "https://Ahdooma.github.io/Ahdoomaland2/work/grass-fed-beef/",
+            "title": "Grass Fed Beef",
+            "image": "https://Ahdooma.github.io/Ahdoomaland2/media/posts/9/Grass-fed-beef-mock-up-1.png",
+            "author": {
+                "name": "Ahdooma"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-11-14T11:02:40-08:00",
+            "date_modified": "2026-11-14T11:02:40-08:00"
+        },
+        {
+            "id": "https://Ahdooma.github.io/Ahdoomaland2/work/wild-bites/",
+            "url": "https://Ahdooma.github.io/Ahdoomaland2/work/wild-bites/",
+            "title": "WILD BITES",
+            "image": "https://Ahdooma.github.io/Ahdoomaland2/media/posts/8/Wild-bites-mockup-1.png",
+            "author": {
+                "name": "Ahdooma"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-11-14T11:01:44-08:00",
+            "date_modified": "2026-11-14T11:01:44-08:00"
+        },
+        {
+            "id": "https://Ahdooma.github.io/Ahdoomaland2/work/muri/",
+            "url": "https://Ahdooma.github.io/Ahdoomaland2/work/muri/",
+            "title": "Muri",
+            "image": "https://Ahdooma.github.io/Ahdoomaland2/media/posts/7/Muri-mockup-1.png",
+            "author": {
+                "name": "Ahdooma"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-11-14T10:51:48-08:00",
+            "date_modified": "2026-11-14T10:51:48-08:00"
+        },
+        {
+            "id": "https://Ahdooma.github.io/Ahdoomaland2/work/daws/",
+            "url": "https://Ahdooma.github.io/Ahdoomaland2/work/daws/",
+            "title": "DAWS",
+            "image": "https://Ahdooma.github.io/Ahdoomaland2/media/posts/6/DAWS-mockup-1.png",
+            "author": {
+                "name": "Ahdooma"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-11-14T10:51:26-08:00",
+            "date_modified": "2026-11-14T10:51:26-08:00"
+        },
+        {
+            "id": "https://Ahdooma.github.io/Ahdoomaland2/work/strata-2/",
+            "url": "https://Ahdooma.github.io/Ahdoomaland2/work/strata-2/",
+            "title": "STRATA",
+            "image": "https://Ahdooma.github.io/Ahdoomaland2/media/posts/5/STRATA-mockup-1.png",
+            "author": {
+                "name": "Ahdooma"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-11-14T10:50:23-08:00",
+            "date_modified": "2026-11-14T10:52:19-08:00"
+        },
         {
             "id": "https://Ahdooma.github.io/Ahdoomaland2/work/lucent/",
             "url": "https://Ahdooma.github.io/Ahdoomaland2/work/lucent/",
